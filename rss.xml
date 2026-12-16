@@ -7,10 +7,12 @@
 <link>https://alwoke.github.io/p12-martinez-alvaro/</link>
 <description>Practica12 - Lenguaje de Marcas</description>
 
+
+
 <item>
 <title>Primera entrada</title>
-<link>https://alwoke.github.io/p12-martinez-alvaro/#entrada-uno</link>
-<guid isPermaLink="false">---</guid>
+<link>https://alwoke.github.io/p12-martinez-alvaro/entradas/20261216-primera-entrada.html</link>
+<guid isPermaLink="false">post01</guid>
 <pubDate>Wed, 16 Dec 2026 21:00:00 +0100</pubDate>
 <description>Primera entrada del blog de Álvaro. Estoy aprendiendo a crear y gestionar un feed RSS y ATOM.</description>
 </item>

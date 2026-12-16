@@ -15,14 +15,8 @@
 <description>Primera entrada del blog de Álvaro. Estoy aprendiendo a crear y gestionar un feed RSS y ATOM.</description>
 </item>
 
-<item>
-<title>---</title>
-<link>---</link>
-<guid isPermaLink="false">---</guid>
-<pubDate>---</pubDate>
-<description>---</description>
-<enclosure url="---" length="---" type="---"/>
-</item>
+
+
 
 </channel>
 

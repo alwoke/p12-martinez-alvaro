@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+
+    <title>Blog navideño de Álvaro</title>
+    <id>https://alwoke.github.io/p12-martinez-alvaro/</id>
+    <updated>2026-12-25T23:10:00+01:00</updated>
+    <subtitle>Practica12 - Lenguaje de Marcas</subtitle>
+
+
+    <author>
+        <name>Álvaro Martínez</name>
+    </author>
+
+    <link href="https://alwoke.github.io/p12-martinez-alvaro/" rel="alternate"  type="text/html"/>
+    <link href="https://alwoke.github.io/p12-martinez-alvaro/atom.xml" rel="self" type="application/atom+xml"/>
+        
+    <entry>
+        <title>Primera entrada</title>
+        <id>https://alwoke.github.io/p12-martinez-alvaro/entradas/20261216-primera-entrada.html</id>
+        <published>2026-12-16T21:00:00+01:00</published>
+        <updated>2026-12-16T21:00:00+01:00</updated>
+        <link href="https://alwoke.github.io/p12-martinez-alvaro/entradas/20261216-primera-entrada.html" rel="alternate"/>
+        <summary>Primera entrada del blog de Álvaro. Estoy aprendiendo a crear y gestionar un feed RSS y ATOM.</summary>
+    </entry>
+
+    <entry>
+        <title>Segunda entrada</title>
+        <id>https://alwoke.github.io/p12-martinez-alvaro/entradas/20261225-segunda-entrada.html</id>
+        <published>2026-12-25T23:10:00+01:00</published>
+        <updated>2026-12-25T23:10:00+01:00</updated>
+        <link href="https://alwoke.github.io/p12-martinez-alvaro/entradas/20261225-segunda-entrada.html" rel="alternate"/>
+        <summary>Segunda entrada del blog de Álvaro. Las vacaciones están siendo relajadas. Entre mis planes se encuentra jugar Persona 3 Reload, llevaba tiempo queriendo jugarlo. No sabía que empezaba tan directo, aunque parece que, después de ahí, ¿la trama no avanza mucho?. Seguiremos informando.</summary>
+    </entry>
+
+</feed>

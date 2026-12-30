@@ -13,7 +13,27 @@
 
     <link href="https://alwoke.github.io/p12-martinez-alvaro/" rel="alternate"  type="text/html"/>
     <link href="https://alwoke.github.io/p12-martinez-alvaro/atom.xml" rel="self" type="application/atom+xml"/>
-        
+
+    <entry>
+        <title>Tercera entrada</title>
+        <id>https://alwoke.github.io/p12-martinez-alvaro/entradas/20261230-tercera-entrada.html</id>
+        <published>2026-12-30T19:30:00+01:00</published>
+        <updated>2026-12-30T19:30:00+01:00</updated>
+        <link href="https://alwoke.github.io/p12-martinez-alvaro/entradas/20261230-tercera-entrada.html" rel="alternate"/>
+        <summary>Tercera entrada del blog navideño. Ayer tuve una reunión telemática con la empresa en que puedo hacer prácticas este primer año de curso. Bastante bien la verdad, excepto que me ofrecieron hacer una prueba técnica que implicaba cosas que todavía no he tocado, como listados y recursividad. He pillado, siendo sinceros.
+    
+        El uso de IA estaba permitido pero como herramienta de aprendizaje y, aún habiéndola usada así para aprender la lógica del ejercicio, se ha hecho duro, distendido y frustrante. Quizás no sea lo mío.</summary>
+    </entry> 
+
+    <entry>
+        <title>Segunda entrada</title>
+        <id>https://alwoke.github.io/p12-martinez-alvaro/entradas/20261225-segunda-entrada.html</id>
+        <published>2026-12-25T23:10:00+01:00</published>
+        <updated>2026-12-25T23:10:00+01:00</updated>
+        <link href="https://alwoke.github.io/p12-martinez-alvaro/entradas/20261225-segunda-entrada.html" rel="alternate"/>
+        <summary>Segunda entrada del blog de Álvaro. Las vacaciones están siendo relajadas. Entre mis planes se encuentra jugar Persona 3 Reload, llevaba tiempo queriendo jugarlo. No sabía que empezaba tan directo, aunque parece que, después de ahí, ¿la trama no avanza mucho?. Seguiremos informando.</summary>
+    </entry> 
+
     <entry>
         <title>Primera entrada</title>
         <id>https://alwoke.github.io/p12-martinez-alvaro/entradas/20261216-primera-entrada.html</id>
@@ -23,13 +43,5 @@
         <summary>Primera entrada del blog de Álvaro. Estoy aprendiendo a crear y gestionar un feed RSS y ATOM.</summary>
     </entry>
 
-    <entry>
-        <title>Segunda entrada</title>
-        <id>https://alwoke.github.io/p12-martinez-alvaro/entradas/20261225-segunda-entrada.html</id>
-        <published>2026-12-25T23:10:00+01:00</published>
-        <updated>2026-12-25T23:10:00+01:00</updated>
-        <link href="https://alwoke.github.io/p12-martinez-alvaro/entradas/20261225-segunda-entrada.html" rel="alternate"/>
-        <summary>Segunda entrada del blog de Álvaro. Las vacaciones están siendo relajadas. Entre mis planes se encuentra jugar Persona 3 Reload, llevaba tiempo queriendo jugarlo. No sabía que empezaba tan directo, aunque parece que, después de ahí, ¿la trama no avanza mucho?. Seguiremos informando.</summary>
-    </entry>
 
 </feed>
